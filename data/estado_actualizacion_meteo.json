@@ -1,5 +1,5 @@
 {
-  "ejecucion_utc": "2027-01-01T18:22:53+00:00",
+  "ejecucion_utc": "2027-01-01T23:56:06+00:00",
   "sitio": "Tres Arroyos / INTA Barrow",
   "latitud": -38.388,
   "longitud": -60.346,
@@ -14,6 +14,6 @@
   "estadistico_operativo": "P50",
   "inicio_pronostico": "2027-01-01",
   "fin_pronostico": "2027-01-07",
-  "miembros_validos_min": 50,
+  "miembros_validos_min": 51,
   "huecos_finales": []
 }
